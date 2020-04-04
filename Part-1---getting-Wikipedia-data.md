@@ -1,5 +1,3 @@
-## Part 1: getting Wikipedia data
-
 **Outcome: a dataset of web documents covering some chosen topics**
 
 
@@ -51,3 +49,6 @@ Now, everybody should choose a category they would like to 'look after' for the 
 ### Feature selection
 
 Which features should we use to generate document representations? We have seen in the course that we can use the n most frequent words in the vocabulary as features, or better, use Mutual Information. Another common way to do this in Information Retrieval is the TF-IDF measure.
+
+Check out the definition of TF-IDF here: [https://en.wikipedia.org/wiki/Tf%E2%80%93idf](https://en.wikipedia.org/wiki/Tf%E2%80%93idf). Can you explain how to use that measure in our setting, where each person is responsible for one Wikipedia category?
+~                                                
